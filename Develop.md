@@ -1,6 +1,7 @@
 ## Develop the YouTube-Resizer extension
 
 |Prereq's|Url|
+|-----|---|
 |Node.js Packaging manager (npm)|http://npmjs.org|
 
 1. Check out the project from GitHub
