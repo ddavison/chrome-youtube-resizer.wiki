@@ -1,0 +1,20 @@
+## Develop the YouTube-Resizer extension
+
+|Prereq's|Url|
+|Node.js Packaging manager (npm)|http://npmjs.org|
+
+1. Check out the project from GitHub
+2. `npm install` in the project directory
+3. `grunt` to compile the source code
+
+Project Heirarchy:
+```sh
+project/
+  src/  <-- all Sources, including images.  Everything in this folder will be transpiled or moved to distro
+  dist/  <-- Distribution folder (what you can "Load Unpacked Extension" in Chrome). You will only see this folder after running `grunt`
+  .travis.yml   <-- I might migrate this into travis later
+  manifest.json  <-- The chrome manifest file.  This is core to Chrome Extensions
+  package.json  <-- This file lets Grunt know which dependencies are required for the project
+  Gruntfile.coffee  <-- build file.  This is what running `grunt` will read
+  example.png  <-- just one example picture that is uploaded to the Chrome Web Store
+```
