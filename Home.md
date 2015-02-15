@@ -1,1 +1,1 @@
-Welcome to the chrome-youtube-resizer wiki!
+# [Develop](https://github.com/ddavison/chrome-youtube-resizer/wiki/Develop)
