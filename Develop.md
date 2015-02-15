@@ -8,7 +8,7 @@
 2. `npm install` in the project directory
 3. `grunt` to compile the source code
 
-Project Heirarchy:
+###Project Heirarchy:
 ```sh
 project/
   src/  <-- all Sources, including images.  Everything in this folder will be transpiled or moved to distro
@@ -19,3 +19,12 @@ project/
   Gruntfile.coffee  <-- build file.  This is what running `grunt` will read
   example.png  <-- just one example picture that is uploaded to the Chrome Web Store
 ```
+
+###Load into Chrome to test
+
+After running `grunt`, you'll see a directory created called `dist/`.  This folder is the extension directory.
+
+1. In Chrome, type into the address bar: `chrome://extensions`
+2. Check "Developer Mode" *(if it isn't already)*
+3. Click "Load Unpacked Extension"
+4. Navigate to the project directory, and click the `dist/` directory and Select it.
