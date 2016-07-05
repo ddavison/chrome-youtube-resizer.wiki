@@ -6,7 +6,8 @@
 
 1. Check out the project from GitHub
 2. `npm install` in the project directory
-3. `grunt` to compile the source code
+3. `bundle install` in the project directory
+4. `grunt` to compile the source code
 
 ###Project Heirarchy:
 ```sh
